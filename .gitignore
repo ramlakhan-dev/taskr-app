@@ -1,0 +1,65 @@
+# ==========================================
+# Root / IDE Level
+# ==========================================
+.idea/
+.vscode/
+.project
+.classpath
+*.iws
+*.iml
+*.ipr
+*.log
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/mcp.json
+.history/*
+.DS_Store
+Thumbs.db
+
+# ==========================================
+# Backend (Spring Boot / Maven)
+# ==========================================
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+# ==========================================
+# Frontend (Angular / Node)
+# ==========================================
+
+# Compiled output
+/dist
+/tmp
+/out-tsc
+/bazel-out
+
+# Node
+/node_modules
+npm-debug.log
+yarn-error.log
+
+# Miscellaneous
+/.angular/cache
+.sass-cache/
+/connect.lock
+/coverage
+/libpeerconnection.log
+testem.log
+/typings
+__screenshots__/
